@@ -5,6 +5,8 @@ Code and processed datasets for **HoSAFC: Adaptive Structure-Attribute Fusion wi
 Xiaoya Kuang, Longlong Lin, Ruikun Luo, Ya Li, and Tao Jia · **AAAI 2027, accepted**.
 [Publication record](https://longlonglin.github.io/publications/#2027) · [SWU Graph Lab](https://swu-graph-lab.github.io/)
 
+![Framework of HoSAFC](framework.png)
+
 ## Setup
 
 Use Python 3.10. The supplied reference setup uses Linux and an NVIDIA RTX A4000
